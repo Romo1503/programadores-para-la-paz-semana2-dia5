@@ -72,3 +72,4 @@ git push -u origin nombres_apellidos
 10. Verificar en GitHub
 
 Entra al repositorio y confirma que tu rama aparece publicada.
+
