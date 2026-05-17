@@ -17,4 +17,5 @@ o incluso influir en la toma de decisión de las personas que vean esa informaci
 con confianza,con seguridad y con un criterio real y veridico para dar opiniones o tomar posiciones.
 La accesibilidad es una forma de inclusion porque asi todas los usuarios tienen la posibilidad de enterarse de cosas por medio
 de internet,tienen la posibilidad de opinar y tomar posicion sobre acontecimientos que suceden en el dia a dia
-
+Como ultima reflexion,este formulario se relaciona mucho con la participacion ciudadana porque me permite a mi como estudiante y participe de la
+comunidad de programadores para la paz opinar,ser critico y dar mi punto de vista con respecto a lo que estamos desarrollando.
